@@ -23,4 +23,6 @@ module "spoke" {
   location            = var.location
   resource_group_name = var.resource_group_name
   tags                = local.tags
+  enable_nsg          = each.value.enable_nsg
+
 }
